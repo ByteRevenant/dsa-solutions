@@ -25,3 +25,11 @@ int main() {
     cout << countBits(n) << endl;
     return 0;
 }
+/* int countBits(int n) {
+    int count = 0;
+    while (n > 0) {
+        n &= (n - 1);
+         count++;
+    }
+    return count;
+} */
