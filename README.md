@@ -5,8 +5,9 @@ This repository contains my solutions to Data Structures and Algorithms (DSA) pr
 ## Current Topics
 
 - Basic Maths
+- Arrays
 
-More topics such as Arrays, Strings, Linked Lists, Trees, Graphs, Dynamic Programming, and others will be added as I continue solving problems.
+More topics such as Strings, Linked Lists, Trees, Graphs, Dynamic Programming, and others will be added as I continue solving problems.
 
 ## Language
 
