@@ -1,4 +1,4 @@
-/* Find the GCD of two integers */
+/* Find the GCD of two integers using Euclidean Algorithm */
 #include <iostream>
 using namespace std;
 
